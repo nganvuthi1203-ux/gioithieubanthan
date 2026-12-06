@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sở thích & Thể thao | Vũ Thị Tuyết Ngân</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- BANNER ĐẦU TRANG CỐ ĐỊNH -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand-box">
+                <div class="brand-logo">
+                    <img src="anh/avatar.jpg" alt="Vũ Thị Tuyết Ngân" onerror="tryNextAvatar(this, 'TN')">
+                </div>
+                <div class="brand-text">
+                    <h1>Vũ Thị Tuyết Ngân</h1>
+                    <p>Góc Sở Thích • Du Lịch, Mua Sắm, Ăn Uống, Âm Nhạc & Gym</p>
+                </div>
+            </div>
+            <div class="header-badge">
+                <i class="fa-solid fa-heart"></i> Sống khỏe – Sống vui mỗi ngày
+            </div>
+        </div>
+    </header>
+
+    <!-- MENU ĐIỀU HƯỚNG CỐ ĐỊNH -->
+    <nav class="site-nav">
+        <div class="container nav-wrap">
+            <button class="menu-toggle" onclick="document.querySelector('.nav-menu').classList.toggle('open')">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fa-solid fa-user"></i> Giới thiệu</a></li>
+                <li><a href="thpt.html"><i class="fa-solid fa-school"></i> Trường THPT cũ</a></li>
+                <li><a href="daihoc.html"><i class="fa-solid fa-graduation-cap"></i> Đại học & Dự án</a></li>
+                <li><a href="sothich.html" class="active"><i class="fa-solid fa-heart"></i> Sở thích & Thể thao</a></li>
+                <li><a href="muctieu.html"><i class="fa-solid fa-bullseye"></i> Mục tiêu & Lộ trình</a></li>
+                <li><a href="lienhe.html"><i class="fa-solid fa-paper-plane"></i> Kết nối & Liên hệ</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container page-layout">
+        <!-- THANH MỤC LỤC BÊN TRÁI -->
+        <aside class="control-panel">
+            <div class="panel-card">
+                <div class="panel-title"><i class="fa-solid fa-spa"></i> Thế giới sở thích</div>
+                <ul class="panel-links">
+                    <li><a href="#dulich"><i class="fa-solid fa-angle-right"></i> Đi du lịch & Vi vu</a></li>
+                    <li><a href="#anuong"><i class="fa-solid fa-angle-right"></i> Ăn uống & Food Tour</a></li>
+                    <li><a href="#muasam"><i class="fa-solid fa-angle-right"></i> Mua sắm & Decor xinh</a></li>
+                    <li><a href="#nghenhac"><i class="fa-solid fa-angle-right"></i> Nghe nhạc thư giãn</a></li>
+                    <li><a href="#thethao"><i class="fa-solid fa-angle-right"></i> Tập gym & Đi bộ</a></li>
+                </ul>
+            </div>
+
+            <div class="panel-card">
+                <div class="panel-title"><i class="fa-solid fa-bookmark"></i> Gu yêu thích</div>
+                <p style="font-size: 13.5px; color: var(--text-sub); margin-bottom: 6px;"><strong>Du lịch:</strong> Biển đảo & Phố cổ</p>
+                <p style="font-size: 13.5px; color: var(--text-sub); margin-bottom: 6px;"><strong>Ẩm thực:</strong> Đồ ăn vặt, Gà rán, Trà sữa</p>
+                <p style="font-size: 13.5px; color: var(--text-sub); margin-bottom: 6px;"><strong>Âm nhạc:</strong> Pop, Acoustic & Chill</p>
+                <p style="font-size: 13.5px; color: var(--text-sub);"><strong>Vận động:</strong> Tập gym & Đi bộ</p>
+            </div>
+        </aside>
+
+        <!-- NỘI DUNG CHÍNH -->
+        <main class="content-area">
+            <div class="bento-grid">
+
+                <!-- MỞ ĐẦU SỞ THÍCH -->
+                <div class="card col-12" style="background: linear-gradient(135deg, #ffffff 0%, #fff3f7 100%);">
+                    <span class="pill-badge"><i class="fa-solid fa-sparkles"></i> Cân bằng cuộc sống & Nạp năng lượng</span>
+                    <h2 style="font-size: 26px; margin-bottom: 10px;">Những Niềm Vui Nhỏ <span class="gradient-text">Làm Nên Cuộc Sống</span></h2>
+                    <p>
+                        Ngoài giờ học trên giảng đường, mình luôn dành thời gian chăm sóc bản thân và tận hưởng cuộc sống theo cách riêng: từ những chuyến <strong>đi du lịch</strong> đổi gió, rủ bạn bè đi <strong>ăn uống</strong>, dạo phố <strong>mua sắm</strong>, đeo tai nghe <strong>nghe nhạc</strong> thư giãn cho đến duy trì thói quen <strong>tập gym và đi bộ</strong> mỗi ngày.
+                    </p>
+                </div>
+
+                <!-- 1. SỞ THÍCH ĐI DU LỊCH -->
+                <div id="dulich" class="card col-12">
+                    <div class="card-header">
+                        <div class="icon-box soft-rose"><i class="fa-solid fa-plane-departure"></i></div>
+                        <h3>1. Đi Du Lịch – Xách Ba Lô Lên Và Tận Hưởng</h3>
+                    </div>
+                    <p style="margin-bottom: 14px;">
+                        Mình rất thích cảm giác được đặt chân tới những vùng đất mới, ngắm nhìn cảnh đẹp thiên nhiên và lưu giữ thật nhiều bức ảnh kỷ niệm cùng gia đình, bạn bè. Từ những chuyến nghỉ dưỡng đón gió biển trong lành ở <strong>Đảo Cát Bà</strong>, vui chơi thỏa thích tại <strong>Khu du lịch Đồi Rồng (Đồ Sơn)</strong> cho tới những dịp vi vu dạo quanh phố phường <strong>Thủ đô Hà Nội</strong>, mỗi chuyến đi đều mang lại cho mình những trải nghiệm đáng nhớ.
+                    </p>
+                    <div class="chip-list" style="margin-bottom: 18px;">
+                        <span class="chip"><i class="fa-solid fa-umbrella-beach"></i> Biển đảo Cát Bà</span>
+                        <span class="chip"><i class="fa-solid fa-water"></i> Đồi Rồng – Đồ Sơn</span>
+                        <span class="chip"><i class="fa-solid fa-city"></i> Vi vu Hà Nội</span>
+                        <span class="chip"><i class="fa-solid fa-camera"></i> Check-in cảnh đẹp</span>
+                    </div>
+
+                    <div class="polaroid-grid">
+                        <div class="polaroid-card col-6">
+                            <div class="polaroid-img">
+                                <img src="anh/dulich1.jpg" alt="Kỷ niệm đi du lịch biển" onerror="tryNextExt(this, 'dulich1', 'fa-umbrella-beach')">
+                            </div>
+                            <div class="polaroid-caption">
+                                <h4>Vitamin Sea & Nắng Gió</h4>
+                                <p>Thư giãn bên bờ biển xanh mát, tạm gác lại mọi deadline học tập.</p>
+                            </div>
+                        </div>
+
+                        <div class="polaroid-card col-6">
+                            <div class="polaroid-img">
+                                <img src="anh/dulich2.jpg" alt="Những chuyến đi cùng bạn bè" onerror="tryNextExt(this, 'dulich2', 'fa-map-location-dot')">
+                            </div>
+                            <div class="polaroid-caption">
+                                <h4>Hành Trình Khám Phá Phố Thị</h4>
+                                <p>Dạo bước qua những con phố đẹp và lưu giữ khoảnh khắc thanh xuân.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. SỞ THÍCH ĂN UỐNG -->
+                <div id="anuong" class="card col-6" style="background: linear-gradient(135deg, #ffffff 0%, #fff6f2 100%);">
+                    <div class="card-header">
+                        <div class="icon-box soft-peach"><i class="fa-solid fa-utensils"></i></div>
+                        <h3>2. Ăn Uống & Food Tour Đất Cảng</h3>
+                    </div>
+                    <p style="margin-bottom: 12px;">
+                        Là một tín đồ ẩm thực chính hiệu, niềm vui mỗi tuần của mình là cùng bạn bè khám phá các quán ăn ngon tại Hải Phòng. Mình đặc biệt mê các món <strong>đồ ăn vặt</strong> đậm chất tuổi trẻ, <strong>gà rán giòn rụm</strong>, những ly trà sữa ngọt dịu hay nhâm nhi <strong>combo bắp nước</strong> thơm lừng mỗi lần ra rạp xem phim.
+                    </p>
+                    <div class="chip-list">
+                        <span class="chip">Food tour Hải Phòng</span>
+                        <span class="chip">Đồ ăn vặt</span>
+                        <span class="chip">Gà rán & Trà sữa</span>
+                        <span class="chip">Bắp nước xem phim</span>
+                    </div>
+                </div>
+
+                <!-- 3. SỞ THÍCH MUA SẮM -->
+                <div id="muasam" class="card col-6" style="background: linear-gradient(135deg, #ffffff 0%, #fdf2f8 100%);">
+                    <div class="card-header">
+                        <div class="icon-box soft-berry"><i class="fa-solid fa-bag-shopping"></i></div>
+                        <h3>3. Mua Sắm & Decor Góc Nhỏ</h3>
+                    </div>
+                    <p style="margin-bottom: 12px;">
+                        Những lúc rảnh rỗi, mình thích đi dạo trung tâm thương mại hoặc lướt xem các cửa hàng thời trang để chọn những bộ trang phục nữ tính, nhẹ nhàng mang gam màu pastel. Bên cạnh quần áo và đồ tập xinh xắn, mình còn thích sắm phụ kiện <strong>decor bàn học</strong>, sổ tay đáng yêu để góc làm việc luôn gọn gàng, truyền cảm hứng.
+                    </p>
+                    <div class="chip-list">
+                        <span class="chip">Thời trang nữ tính</span>
+                        <span class="chip">Đồ tập & Phụ kiện</span>
+                        <span class="chip">Decor góc học tập</span>
+                        <span class="chip">Sổ tay & Đồ xinh</span>
+                    </div>
+                </div>
+
+                <!-- 4. SỞ THÍCH NGHE NHẠC -->
+                <div id="nghenhac" class="card col-12" style="background: linear-gradient(135deg, #ffffff 0%, #f8f2ff 100%);">
+                    <div class="card-header">
+                        <div class="icon-box soft-lavender"><i class="fa-solid fa-headphones"></i></div>
+                        <h3>4. Nghe Nhạc – Giai Điệu Cho Mọi Khoảnh Khắc</h3>
+                    </div>
+                    <p style="margin-bottom: 14px;">
+                        Âm nhạc gần như đồng hành với mình suốt cả ngày. Khi học bài hay thiết kế giao diện, mình thường mở những bản <strong>nhạc Acoustic, Lo-fi hoặc nhạc phim Ghibli</strong> nhẹ nhàng để dễ tập trung. Lúc <strong>tập gym</strong>, những bản <strong>Pop và Dance sôi động</strong> giúp mình tràn đầy năng lượng; còn khi <strong>đi bộ</strong> hóng gió buổi chiều, mình lại thích thả mình theo những giai điệu Ballad êm dịu.
+                    </p>
+                    <div class="chip-list">
+                        <span class="chip"><i class="fa-solid fa-music"></i> Nhạc Pop & Ballad</span>
+                        <span class="chip"><i class="fa-solid fa-guitar"></i> Acoustic & Lo-fi Chill</span>
+                        <span class="chip"><i class="fa-solid fa-bolt"></i> Workout Playlist (Tập Gym)</span>
+                        <span class="chip"><i class="fa-solid fa-cloud-sun"></i> Giai điệu đi bộ chiều</span>
+                    </div>
+                </div>
+
+                <!-- 5. SỞ THÍCH TẬP GYM & ĐI BỘ -->
+                <div id="thethao" class="card col-12">
+                    <div class="card-header">
+                        <div class="icon-box soft-rose"><i class="fa-solid fa-dumbbell"></i></div>
+                        <h3>5. Tập Gym & Đi Bộ – Rèn Luyện Sức Khỏe Mỗi Ngày</h3>
+                    </div>
+                    <p style="margin-bottom: 14px;">
+                        Để cân bằng giữa sở thích ăn uống và thời gian ngồi học máy tính nhiều giờ, mình duy trì thói quen <strong>tập gym</strong> kết hợp <strong>đi bộ</strong> đều đặn. Tập gym giúp mình tăng sức bền, cải thiện vóc dáng và giải tỏa căng thẳng cực kỳ hiệu quả, trong khi đi bộ nhẹ nhàng ngoài trời giúp tinh thần thư thái và ngủ ngon hơn mỗi tối.
+                    </p>
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Thời gian</th>
+                                    <th>Hoạt động</th>
+                                    <th>Khung giờ</th>
+                                    <th>Mục tiêu rèn luyện</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Thứ 2, Thứ 4, Thứ 6</strong></td>
+                                    <td>Tập Gym (Cardio & Toàn thân)</td>
+                                    <td>17:30 – 18:45</td>
+                                    <td>Tăng sức bền, săn chắc cơ thể và giải tỏa căng thẳng</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Thứ 3 & Thứ 5</strong></td>
+                                    <td>Đi bộ thư giãn & Nghe nhạc</td>
+                                    <td>17:30 – 18:30</td>
+                                    <td>Vận động nhẹ nhàng, hít thở không khí trong lành</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Cuối tuần</strong></td>
+                                    <td>Đi bộ buổi sáng & Giãn cơ</td>
+                                    <td>07:00 – 08:00</td>
+                                    <td>Khởi động ngày mới tươi tắn, nạp năng lượng tích cực</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>&copy; 2026 <strong>Vũ Thị Tuyết Ngân</strong> – Khoa CNTT, Trường Đại học Hải Phòng</span>
+            <span>MSV: 233148201139 • Sống vui tươi mỗi ngày</span>
+        </div>
+    </footer>
+
+    <script>
+        function tryNextAvatar(img, fallbackText) {
+            const candidates = ['anh/avatar.png', 'anh/avatar.jpeg', 'anh/avatar.webp', 'avatar.jpg', 'avatar.png'];
+            const step = parseInt(img.dataset.step || '0', 10);
+            if (step < candidates.length) {
+                img.dataset.step = step + 1;
+                img.src = candidates[step];
+            } else {
+                img.style.display = 'none';
+                img.parentElement.innerHTML = fallbackText;
+            }
+        }
+
+        function tryNextExt(img, name, iconClass) {
+            const exts = ['.png', '.jpeg', '.webp', '.JPG', '.PNG'];
+            const step = parseInt(img.dataset.step || '0', 10);
+            if (step < exts.length) {
+                img.dataset.step = step + 1;
+                img.src = 'anh/' + name + exts[step];
+            } else {
+                img.style.display = 'none';
+                img.parentElement.innerHTML = '<i class="fa-solid ' + iconClass + '" style="font-size:38px; color:var(--rose-main);"></i>';
+            }
+        }
+    </script>
+
+</body>
+</html>

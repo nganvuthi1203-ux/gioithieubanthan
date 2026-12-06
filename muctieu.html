@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mục tiêu & Lộ trình tương lai | Vũ Thị Tuyết Ngân</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- BANNER ĐẦU TRANG CỐ ĐỊNH -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand-box">
+                <div class="brand-logo">
+                    <img src="anh/avatar.jpg" alt="Vũ Thị Tuyết Ngân" onerror="tryNextAvatar(this, 'TN')">
+                </div>
+                <div class="brand-text">
+                    <h1>Vũ Thị Tuyết Ngân</h1>
+                    <p>Mục Tiêu & Lộ Trình Tương Lai • Sinh viên CNTT – Đại học Hải Phòng</p>
+                </div>
+            </div>
+            <div class="header-badge">
+                <i class="fa-solid fa-bullseye"></i> Kiên trì – Sáng tạo – Bứt phá
+            </div>
+        </div>
+    </header>
+
+    <!-- MENU ĐIỀU HƯỚNG CỐ ĐỊNH -->
+    <nav class="site-nav">
+        <div class="container nav-wrap">
+            <button class="menu-toggle" onclick="document.querySelector('.nav-menu').classList.toggle('open')">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fa-solid fa-user"></i> Giới thiệu</a></li>
+                <li><a href="thpt.html"><i class="fa-solid fa-school"></i> Trường THPT cũ</a></li>
+                <li><a href="daihoc.html"><i class="fa-solid fa-graduation-cap"></i> Đại học & Dự án</a></li>
+                <li><a href="sothich.html"><i class="fa-solid fa-heart"></i> Sở thích & Thể thao</a></li>
+                <li><a href="muctieu.html" class="active"><i class="fa-solid fa-bullseye"></i> Mục tiêu & Lộ trình</a></li>
+                <li><a href="lienhe.html"><i class="fa-solid fa-paper-plane"></i> Kết nối & Liên hệ</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container page-layout">
+        <!-- THANH MỤC LỤC BÊN TRÁI -->
+        <aside class="control-panel">
+            <div class="panel-card">
+                <div class="panel-title"><i class="fa-solid fa-spa"></i> Định hướng tương lai</div>
+                <ul class="panel-links">
+                    <li><a href="#dinhhuong"><i class="fa-solid fa-angle-right"></i> Tầm nhìn nghề nghiệp</a></li>
+                    <li><a href="#cotmoc"><i class="fa-solid fa-angle-right"></i> 3 cột mốc trọng tâm</a></li>
+                    <li><a href="#lotrinh"><i class="fa-solid fa-angle-right"></i> Lộ trình chi tiết 2026–2030</a></li>
+                    <li><a href="#kehoach"><i class="fa-solid fa-angle-right"></i> Kế hoạch trau dồi kỹ năng</a></li>
+                </ul>
+            </div>
+
+            <div class="panel-card">
+                <div class="panel-title"><i class="fa-solid fa-sparkles"></i> Phương châm sống</div>
+                <p style="font-size: 13.5px; color: var(--text-sub); font-style: italic;">
+                    “Mỗi dòng code chỉn chu và mỗi nét vẽ tận tâm hôm nay chính là viên gạch xây nên tương lai vững vàng ngày mai.”
+                </p>
+            </div>
+        </aside>
+
+        <!-- NỘI DUNG CHÍNH -->
+        <main class="content-area">
+            <div class="bento-grid">
+
+                <!-- 1. TẦM NHÌN NGHỀ NGHIỆP -->
+                <div id="dinhhuong" class="card col-12" style="background: linear-gradient(135deg, #ffffff 0%, #fff3f7 100%);">
+                    <span class="pill-badge"><i class="fa-solid fa-compass"></i> Định hướng phát triển bản thân</span>
+                    <h2 style="font-size: 26px; margin-bottom: 10px;">Hành Trình Trở Thành <span class="gradient-text">UI/UX Designer & Creative Developer</span></h2>
+                    <p>
+                        Với nền tảng kiến thức từ <strong>Khoa Công nghệ thông tin – Trường Đại học Hải Phòng</strong> cùng niềm yêu thích thiết kế giao diện trên <strong>Figma</strong> và diễn hoạt nhân vật <strong>2D Moho</strong>, mục tiêu của mình là kết hợp hài hòa giữa tư duy lập trình logic và thẩm mỹ tinh tế để tạo ra những sản phẩm Web, Mobile và nội dung số thân thiện, giàu cảm xúc cho người dùng.
+                    </p>
+                    <div class="btn-group">
+                        <a href="daihoc.html" class="btn btn-primary"><i class="fa-solid fa-folder-open"></i> Xem các dự án đã làm</a>
+                        <a href="lienhe.html" class="btn btn-outline"><i class="fa-solid fa-paper-plane"></i> Kết nối hợp tác</a>
+                    </div>
+                </div>
+
+                <!-- 2. 3 CỘT MỐC TRỌNG TÂM -->
+                <div id="cotmoc" class="card col-4">
+                    <div class="card-header">
+                        <div class="icon-box soft-rose"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <h3>Ngắn Hạn</h3>
+                    </div>
+                    <p>Hoàn thành xuất sắc chương trình Đại học tại HPU, đạt chứng chỉ ngoại ngữ TOEIC và xây dựng bộ Portfolio cá nhân chuyên nghiệp.</p>
+                </div>
+
+                <div class="card col-4">
+                    <div class="card-header">
+                        <div class="icon-box soft-peach"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>Trung Hạn</h3>
+                    </div>
+                    <p>Trở thành chuyên viên thiết kế UI/UX & lập trình Frontend/Mobile tại môi trường công nghệ năng động, tham gia phát triển sản phẩm thực tế.</p>
+                </div>
+
+                <div class="card col-4">
+                    <div class="card-header">
+                        <div class="icon-box soft-lavender"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                        <h3>Dài Hạn</h3>
+                    </div>
+                    <p>Kiến tạo các nền tảng giáo dục tương tác kết hợp Trí tuệ nhân tạo (AI), thiết kế trải nghiệm tinh tế và đồ họa hoạt hình 2D.</p>
+                </div>
+
+                <!-- 3. LỘ TRÌNH CHI TIẾT 2026 - 2030 -->
+                <div id="lotrinh" class="card col-12">
+                    <div class="card-header">
+                        <div class="icon-box soft-rose"><i class="fa-solid fa-route"></i></div>
+                        <h3>Lộ Trình Tương Lai (2026 – 2030)</h3>
+                    </div>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-year">Giai đoạn 1 (Cuối năm 2026 – 2027): Về Đích Giảng Đường & Hoàn Thiện Nền Tảng</div>
+                            <p>Bảo vệ thành công đồ án cuối khóa và khóa luận tốt nghiệp tại Khoa CNTT – Đại học Hải Phòng; nâng cao kỹ năng tiếng Anh chuyên ngành (TOEIC) và đóng gói hoàn chỉnh các dự án như <em>HPU Canteen</em>, <em>Điểm danh QR Code</em> lên GitHub.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">Giai đoạn 2 (2027 – 2028): Gia Nhập Doanh Nghiệp Công Nghệ</div>
+                            <p>Đảm nhận vị trí <strong>UI/UX Product Designer</strong> hoặc <strong>Frontend / Flutter Developer</strong>, trực tiếp tham gia quy trình thiết kế Design System, nghiên cứu trải nghiệm người dùng và phát triển ứng dụng đa nền tảng.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">Giai đoạn 3 (2028 – 2029): Nâng Tầm Chuyên Môn & Sáng Tạo Số</div>
+                            <p>Phát triển sâu kỹ năng Motion UI (chuyển động giao diện), kết hợp kinh nghiệm diễn hoạt 2D trên Moho và công cụ Generative AI để tối ưu hóa tốc độ sáng tạo sản phẩm số.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">Giai đoạn 4 (Từ năm 2030 trở đi): Xây Dựng Sản Phẩm Mang Dấu Ấn Riêng</div>
+                            <p>Dẫn dắt các dự án ứng dụng công nghệ vào giáo dục và đời sống, truyền cảm hứng cho các bạn sinh viên yêu thích sự giao thoa giữa Lập trình và Nghệ thuật thiết kế.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. KẾ HOẠCH TRAU DỒI KỸ NĂNG -->
+                <div id="kehoach" class="card col-12">
+                    <div class="card-header">
+                        <div class="icon-box soft-berry"><i class="fa-solid fa-list-check"></i></div>
+                        <h3>Kế Hoạch Hành Động & Mục Tiêu Kỹ Năng</h3>
+                    </div>
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Lĩnh vực</th>
+                                    <th>Mục tiêu cụ thể</th>
+                                    <th>Công cụ / Công nghệ</th>
+                                    <th>Trạng thái</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Thiết kế UI/UX</strong></td>
+                                    <td>Thành thạo Design System, Auto Layout & Interactive Prototype</td>
+                                    <td>Figma, FigJam</td>
+                                    <td><span class="chip">Đang phát triển sâu</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Lập trình Web & App</strong></td>
+                                    <td>Xây dựng giao diện chuẩn Responsive & ứng dụng di động mượt mà</td>
+                                    <td>HTML/CSS, Tailwind, Flutter, Android</td>
+                                    <td><span class="chip">Thực hành qua dự án</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Ứng dụng AI</strong></td>
+                                    <td>Tích hợp Agent AI & công cụ hỗ trợ học tập thông minh</td>
+                                    <td>Python, Generative AI</td>
+                                    <td><span class="chip">Nghiên cứu khoa học</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Ngoại ngữ & Sức khỏe</strong></td>
+                                    <td>Đạt mục tiêu điểm TOEIC & duy trì lịch tập gym, đi bộ đều đặn</td>
+                                    <td>Tự học & Luyện tập hàng tuần</td>
+                                    <td><span class="chip">Duy trì mỗi ngày</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>&copy; 2026 <strong>Vũ Thị Tuyết Ngân</strong> – Khoa CNTT, Trường Đại học Hải Phòng</span>
+            <span>MSV: 233148201139 • Hướng tới tương lai rạng rỡ</span>
+        </div>
+    </footer>
+
+    <script>
+        function tryNextAvatar(img, fallbackText) {
+            const candidates = ['anh/avatar.png', 'anh/avatar.jpeg', 'anh/avatar.webp', 'avatar.jpg', 'avatar.png'];
+            const step = parseInt(img.dataset.step || '0', 10);
+            if (step < candidates.length) {
+                img.dataset.step = step + 1;
+                img.src = candidates[step];
+            } else {
+                img.style.display = 'none';
+                img.parentElement.innerHTML = fallbackText;
+            }
+        }
+    </script>
+
+</body>
+</html>

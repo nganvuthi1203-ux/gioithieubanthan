@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đại học & Dự án | Vũ Thị Tuyết Ngân</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- BANNER ĐẦU TRANG CỐ ĐỊNH -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand-box">
+                <div class="brand-logo">
+                    <img src="anh/avatar.jpg" alt="Vũ Thị Tuyết Ngân" onerror="tryNextAvatar(this, 'TN')">
+                </div>
+                <div class="brand-text">
+                    <h1>Vũ Thị Tuyết Ngân</h1>
+                    <p>Hành trình Đại học • Khoa Công nghệ thông tin – Đại học Hải Phòng</p>
+                </div>
+            </div>
+            <div class="header-badge">
+                <i class="fa-solid fa-graduation-cap"></i> MSV: 233148201139 • HPU
+            </div>
+        </div>
+    </header>
+
+    <!-- MENU ĐIỀU HƯỚNG CỐ ĐỊNH -->
+    <nav class="site-nav">
+        <div class="container nav-wrap">
+            <button class="menu-toggle" onclick="document.querySelector('.nav-menu').classList.toggle('open')">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fa-solid fa-user"></i> Giới thiệu</a></li>
+                <li><a href="thpt.html"><i class="fa-solid fa-school"></i> Trường THPT cũ</a></li>
+                <li><a href="daihoc.html" class="active"><i class="fa-solid fa-graduation-cap"></i> Đại học & Dự án</a></li>
+                <li><a href="sothich.html"><i class="fa-solid fa-heart"></i> Sở thích & Thể thao</a></li>
+               <li><a href="muctieu.html"><i class="fa-solid fa-bullseye"></i> Mục tiêu & Lộ trình</a></li>
+               <li><a href="lienhe.html"><i class="fa-solid fa-paper-plane"></i> Kết nối & Liên hệ</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container page-layout">
+        <!-- THANH MỤC LỤC BÊN TRÁI -->
+        <aside class="control-panel">
+            <div class="panel-card">
+                <div class="panel-title"><i class="fa-solid fa-spa"></i> Góc giảng đường</div>
+                <ul class="panel-links">
+                    <li><a href="#khoacntt"><i class="fa-solid fa-angle-right"></i> Khoa CNTT & Cảm hứng</a></li>
+                    <li><a href="#gdqp"><i class="fa-solid fa-angle-right"></i> Kì học Giáo dục Quốc phòng</a></li>
+                    <li><a href="#banbe"><i class="fa-solid fa-angle-right"></i> Những người bạn đồng hành</a></li>
+                    <li><a href="#duan"><i class="fa-solid fa-angle-right"></i> Dự án & NCKH đã làm</a></li>
+                </ul>
+            </div>
+
+            <div class="panel-card">
+                <div class="panel-title"><i class="fa-solid fa-bookmark"></i> Hồ sơ sinh viên</div>
+                <p style="font-size: 13.5px; color: var(--text-sub); margin-bottom: 6px;"><strong>Trường:</strong> Đại học Hải Phòng (HPU)</p>
+                <p style="font-size: 13.5px; color: var(--text-sub); margin-bottom: 6px;"><strong>Khoa:</strong> Công nghệ thông tin</p>
+                <p style="font-size: 13.5px; color: var(--text-sub); margin-bottom: 6px;"><strong>Mã SV:</strong> 233148201139</p>
+                <p style="font-size: 13.5px; color: var(--text-sub);"><strong>GitHub:</strong> nganvuthi1203-ux</p>
+            </div>
+        </aside>
+
+        <!-- NỘI DUNG CHÍNH -->
+        <main class="content-area">
+            <div class="bento-grid">
+
+                <!-- 1. GIỚI THIỆU & TRUYỀN CẢM HỨNG VỀ KHOA CNTT -->
+                <div id="khoacntt" class="card col-12" style="background: linear-gradient(135deg, #ffffff 0%, #fff3f7 100%);">
+                    <span class="pill-badge"><i class="fa-solid fa-laptop-code"></i> Khoa Công nghệ thông tin – Trường Đại học Hải Phòng</span>
+                    <h2 style="font-size: 26px; margin-bottom: 12px;">Nơi Những Dòng Code Hóa Thành <span class="gradient-text">Sáng Tạo & Đam Mê</span></h2>
+                    <p style="margin-bottom: 12px;">
+                        Nhiều người thường nghĩ Công nghệ thông tin là thế giới khô khan của những con số và màn hình đen trắng. Nhưng từ khi trở thành sinh viên <strong>Khoa Công nghệ thông tin – Trường Đại học Hải Phòng (HPU)</strong>, mình nhận ra đây thực sự là một <em>“xưởng sáng tạo diệu kỳ”</em> — nơi tư duy logic gặp gỡ nghệ thuật thẩm mỹ để biến mọi ý tưởng thành những sản phẩm chạm tới cuộc sống.
+                    </p>
+                    <p>
+                        Tại Khoa CNTT, chúng mình không chỉ được trang bị nền tảng vững chắc về lập trình Web, ứng dụng di động, cơ sở dữ liệu hay Trí tuệ nhân tạo (AI), mà còn luôn nhận được sự đồng hành tận tâm của các thầy cô giàu nhiệt huyết. Chính môi trường cởi mở, khuyến khích sinh viên dám thử nghiệm và nghiên cứu khoa học đã truyền cho mình nguồn cảm hứng mạnh mẽ để tự tin theo đuổi con đường thiết kế UI/UX, phát triển phần mềm và đồ họa 2D.
+                    </p>
+                </div>
+
+                <div class="card col-6">
+                    <div class="card-header">
+                        <div class="icon-box soft-rose"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                        <h3>Cảm Hứng Sáng Tạo Không Giới Hạn</h3>
+                    </div>
+                    <p>Học CNTT giúp mình hiểu rằng mỗi dòng mã đều mang một sứ mệnh: làm cho cuộc sống tiện lợi và dịu dàng hơn — từ một chiếc app điểm danh nhanh gọn đến hệ thống đặt món căng tin cho sinh viên.</p>
+                </div>
+
+                <div class="card col-6">
+                    <div class="card-header">
+                        <div class="icon-box soft-peach"><i class="fa-solid fa-chalkboard-user"></i></div>
+                        <h3>Thầy Cô Tận Tâm & Sân Chơi Học Thuật</h3>
+                    </div>
+                    <p>Sự định hướng sát sao của giảng viên Khoa CNTT cùng các buổi bảo vệ đề tài nghiên cứu khoa học đã giúp mình rèn bản lĩnh làm việc nhóm và tư duy giải quyết vấn đề thực tế.</p>
+                </div>
+
+                <!-- 2. KÌ HỌC GIÁO DỤC QUỐC PHÒNG & AN NINH -->
+                <div id="gdqp" class="card col-12">
+                    <span class="pill-badge"><i class="fa-solid fa-shield-heart"></i> Thanh xuân màu xanh áo lính</span>
+                    <h2 style="font-size: 25px; margin-bottom: 10px;">Kì Học <span class="gradient-text">Giáo Dục Quốc Phòng & An Ninh</span></h2>
+                    <p style="margin-bottom: 18px;">
+                        Nếu phải chọn một quãng thời gian đặc biệt nhất thời sinh viên Đại học Hải Phòng, đó chắc chắn là những tuần lễ khoác lên mình bộ quân phục xanh tại Trung tâm Giáo dục Quốc phòng và An ninh. Tạm rời xa bàn phím và những dòng code, chúng mình được sống trong nhịp sinh hoạt kỷ luật nhưng tràn ngập tiếng cười của đời sống chiến sĩ.
+                    </p>
+
+                    <div class="timeline" style="margin-bottom: 22px;">
+                        <div class="timeline-item">
+                            <div class="timeline-year">05:30 Sáng – Tiếng Còi Báo Thức & Chăn Vuông Bao Diêm</div>
+                            <p>Những buổi sáng tập thể dục sớm trong sương, cùng nhau căn chỉnh từng góc chăn vuông vức và kiểm tra nội vụ phòng ở sao cho gọn gàng nhất.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">Nắng Thao Trường – Điều Lệnh Đội Ngũ & Tháo Lắp Súng</div>
+                            <p>Những giờ học thực hành ngoài sân tập dưới nắng gió Hải Phòng, rèn sự kiên trì, tính đồng đội qua từng bước đi đều và những bài học kỹ năng quân sự thú vị.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">Đêm Nội Trú – Gác Đêm & Tiếng Hát Đồng Đội</div>
+                            <p>Khoảng thời gian đáng nhớ nhất là những buổi tối quây quần sinh hoạt văn nghệ, những ca gác đêm rì rầm trò chuyện giúp cả tiểu đội xích lại gần nhau hơn.</p>
+                        </div>
+                    </div>
+
+                    <!-- Khung ảnh kỉ niệm GDQP (tự động nhận ảnh gdqp1, gdqp2 hoặc hiển thị icon xinh xắn nếu chưa thêm ảnh) -->
+                    <div class="polaroid-grid">
+                        <div class="polaroid-card col-6">
+                            <div class="polaroid-img">
+                                <img src="anh/anh09.jpg" alt="Kỷ niệm thao trường Giáo dục Quốc phòng" onerror="tryNextExt(this, 'gdqp1', 'fa-person-military-rifle')">
+                            </div>
+                            <div class="polaroid-caption">
+                                <h4>Sắc Xanh Trên Thao Trường</h4>
+                                <p>Nụ cười rạng rỡ trong bộ quân phục những ngày học tập và rèn luyện tại HPU.</p>
+                            </div>
+                        </div>
+
+                        <div class="polaroid-card col-6">
+                            <div class="polaroid-img">
+                                <img src="anh/anh10.jpg" alt="Tiểu đội khu nội trú Giáo dục Quốc phòng" onerror="tryNextExt(this, 'gdqp2', 'fa-users-rays')">
+                            </div>
+                            <div class="polaroid-caption">
+                                <h4>Kỷ Niệm Khu Nội Trú</h4>
+                                <p>Những ngày ăn cùng mâm, ngủ cùng phòng và chia sẻ mọi khoảnh khắc thanh xuân.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. GIỚI THIỆU NHỮNG NGƯỜI BẠN ĐỒNG HÀNH -->
+                <div id="banbe" class="card col-12" style="background: linear-gradient(135deg, #ffffff 0%, #fff4f7 100%);">
+                    <span class="pill-badge"><i class="fa-solid fa-user-group"></i> Tình bạn giảng đường</span>
+                    <h2 style="font-size: 25px; margin-bottom: 10px;">Những Người Bạn <span class="gradient-text">Đồng Hành Tuyệt Vời</span></h2>
+                    <p style="margin-bottom: 16px;">
+                        Hành trình chinh phục ngành Công nghệ thông tin sẽ chẳng thể trọn vẹn nếu thiếu đi những người bạn luôn sát cánh bên mình — từ những buổi học nhóm xuyên trưa trên thư viện, những lần cùng nhau gỡ lỗi (fix bug) trước hạn nộp bài, cho đến những buổi dạo chơi thư giãn sau kỳ thi căng thẳng.
+                    </p>
+                
+
+                    <div class="polaroid-grid">
+                        <div class="polaroid-card col-6">
+                            <div class="polaroid-img">
+                                <img src="anh/anh11.jpg" alt="Hội bạn thân giảng đường Đại học Hải Phòng" onerror="tryNextExt(this, 'banbe1', 'fa-heart')">
+                            </div>
+                            <div class="polaroid-caption">
+                                <h4>Những Ngày Cùng Nhau Cố Gắng</h4>
+                                <p>Đồng hành từ giảng đường Khoa CNTT đến những buổi bảo vệ đồ án đầy kỷ niệm.</p>
+                            </div>
+                        </div>
+
+                        <div class="polaroid-card col-6">
+                            <div class="polaroid-img">
+                                <img src="anh/anh12.jpg" alt="Khoảnh khắc vui vẻ cùng nhóm bạn Đại học" onerror="tryNextExt(this, 'banbe2', 'fa-face-smile-wink')">
+                            </div>
+                            <div class="polaroid-caption">
+                                <h4>Năng Lượng Tích Cực Mỗi Ngày</h4>
+                                <p>Tiếng cười giòn tan sau những giờ học lập trình và những chuyến đi chơi cuối tuần.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. MỘT SỐ DỰ ÁN & NCKH MÌNH ĐÃ LÀM -->
+                <div id="duan" class="card col-12">
+                    <span class="pill-badge"><i class="fa-solid fa-folder-open"></i> Sản phẩm học tập & Nghiên cứu</span>
+                    <h2 style="font-size: 25px; margin-bottom: 6px;">Một Số <span class="gradient-text">Dự Án Mình Đã Làm</span></h2>
+                    <p>Tổng hợp các ứng dụng Web, Mobile, đề tài nghiên cứu khoa học và sản phẩm sáng tạo mình đã thực hiện trong thời gian học tại HPU:</p>
+                </div>
+
+
+                <div class="card col-6">
+                    <div class="card-header">
+                        <div class="icon-box soft-peach"><i class="fa-solid fa-qrcode"></i></div>
+                        <h3>Ứng Dụng Điểm Danh Bằng QR Code</h3>
+                    </div>
+                    <p>Ứng dụng di động Android phục vụ điểm danh sinh viên Trường Đại học Hải Phòng bằng mã QR động theo từng phiên học, tích hợp quản lý buổi học và phân quyền người dùng.</p>
+                    <div class="chip-list">
+                        <span class="chip">Android Studio</span>
+                        <span class="chip">Java / Kotlin</span>
+                        <span class="chip">Dynamic QR</span>
+                    </div>
+                </div>
+
+            
+                <div class="card col-6">
+                    <div class="card-header">
+                        <div class="icon-box soft-lavender"><i class="fa-solid fa-robot"></i></div>
+                        <h3>NCKH: Chatbot Agent AI Học Tập</h3>
+                    </div>
+                    <p>Đề tài nghiên cứu khoa học ứng dụng Agent AI xây dựng hệ thống Chatbot tư vấn và hỗ trợ sinh viên học tập các học phần chuyên ngành tại Khoa CNTT, Trường Đại học Hải Phòng.</p>
+                    <div class="chip-list">
+                        <span class="chip">Agent AI</span>
+                        <span class="chip">Chatbot</span>
+                        <span class="chip">NCKH Sinh viên</span>
+                    </div>
+                </div>
+
+                <div class="card col-6">
+                    <div class="card-header">
+                        <div class="icon-box soft-berry"><i class="fa-solid fa-chalkboard"></i></div>
+                        <h3>NCKH: Quản Lý Bài Tập Tương Tác</h3>
+                    </div>
+                    <p>Nghiên cứu xây dựng hệ thống hỗ trợ thiết kế và quản lý bài tập tương tác trực tuyến phục vụ giảng dạy cùng nhóm bạn đồng hành tại Khoa Công nghệ thông tin.</p>
+                    <div class="chip-list">
+                        <span class="chip">EdTech</span>
+                        <span class="chip">Web App</span>
+                        <span class="chip">Làm việc nhóm</span>
+                    </div>
+                </div>
+
+        
+                <div class="card col-6">
+                    <div class="card-header">
+                        <div class="icon-box soft-rose"><i class="fa-solid fa-table-tennis-paddle-ball"></i></div>
+                        <h3>Ứng Dụng Quản Lý Chi Tiêu</h3>
+                    </div>
+                    <p>Ứng dụng Android hỗ trợ quản lý chi tiêu cá nhân, theo dõi các khoản chi tiêu và cung cấp báo cáo tài chính chi tiết.</p>
+                    <div class="chip-list">
+                        <span class="chip">Android</span>
+                        <span class="chip">Cloud Firestore</span>
+                        <span class="chip">UI/UX</span>
+                    </div>
+                </div>
+
+
+            </div>
+        </main>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>&copy; 2026 <strong>Vũ Thị Tuyết Ngân</strong> – Khoa CNTT, Trường Đại học Hải Phòng</span>
+            <span>MSV: 233148201139 • GitHub: nganvuthi1203-ux</span>
+        </div>
+    </footer>
+
+    <script>
+        // Tự động nhận diện ảnh avatar trên Header
+        function tryNextAvatar(img, fallbackText) {
+            const candidates = ['anh/avatar.png', 'anh/avatar.jpeg', 'anh/avatar.webp', 'avatar.jpg', 'avatar.png'];
+            const step = parseInt(img.dataset.step || '0', 10);
+            if (step < candidates.length) {
+                img.dataset.step = step + 1;
+                img.src = candidates[step];
+            } else {
+                img.style.display = 'none';
+                img.parentElement.innerHTML = fallbackText;
+            }
+        }
+
+        // Tự động dò định dạng ảnh GDQP & Bạn bè (gdqp1, gdqp2, banbe1, banbe2)
+        function tryNextExt(img, name, iconClass) {
+            const exts = ['.png', '.jpeg', '.webp', '.JPG', '.PNG'];
+            const step = parseInt(img.dataset.step || '0', 10);
+            if (step < exts.length) {
+                img.dataset.step = step + 1;
+                img.src = 'anh/' + name + exts[step];
+            } else {
+                img.style.display = 'none';
+                img.parentElement.innerHTML = '<i class="fa-solid ' + iconClass + '" style="font-size:38px; color:var(--rose-main);"></i>';
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kết nối & Liên hệ | Vũ Thị Tuyết Ngân</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- BANNER ĐẦU TRANG CỐ ĐỊNH -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand-box">
+                <div class="brand-logo">
+                    <img src="anh/avatar.jpg" alt="Vũ Thị Tuyết Ngân" onerror="tryNextAvatar(this, 'TN')">
+                </div>
+                <div class="brand-text">
+                    <h1>Vũ Thị Tuyết Ngân</h1>
+                    <p>Kết Nối & Liên Hệ • Giao Lưu Học Tập, Dự Án & Bạn Bè</p>
+                </div>
+            </div>
+            <div class="header-badge">
+                <i class="fa-solid fa-heart"></i> Rất vui được làm quen với bạn!
+            </div>
+        </div>
+    </header>
+
+    <!-- MENU ĐIỀU HƯỚNG CỐ ĐỊNH -->
+    <nav class="site-nav">
+        <div class="container nav-wrap">
+            <button class="menu-toggle" onclick="document.querySelector('.nav-menu').classList.toggle('open')">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fa-solid fa-user"></i> Giới thiệu</a></li>
+                <li><a href="thpt.html"><i class="fa-solid fa-school"></i> Trường THPT cũ</a></li>
+                <li><a href="daihoc.html"><i class="fa-solid fa-graduation-cap"></i> Đại học & Dự án</a></li>
+                <li><a href="sothich.html"><i class="fa-solid fa-heart"></i> Sở thích & Thể thao</a></li>
+                <li><a href="muctieu.html"><i class="fa-solid fa-bullseye"></i> Mục tiêu & Lộ trình</a></li>
+                <li><a href="lienhe.html" class="active"><i class="fa-solid fa-paper-plane"></i> Kết nối & Liên hệ</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container page-layout">
+        <!-- THANH MỤC LỤC BÊN TRÁI -->
+        <aside class="control-panel">
+            <div class="panel-card">
+                <div class="panel-title"><i class="fa-solid fa-spa"></i> Mục lục liên hệ</div>
+                <ul class="panel-links">
+                    <li><a href="#kenhketnoi"><i class="fa-solid fa-angle-right"></i> Kênh kết nối trực tuyến</a></li>
+                    <li><a href="#guiloinhan"><i class="fa-solid fa-angle-right"></i> Gửi lời nhắn trực tiếp</a></li>
+                    <li><a href="#hoidap"><i class="fa-solid fa-angle-right"></i> Câu hỏi thường gặp</a></li>
+                </ul>
+            </div>
+
+            <div class="panel-card">
+                <div class="panel-title"><i class="fa-solid fa-location-dot"></i> Thông tin nhanh</div>
+                <p style="font-size: 13.5px; color: var(--text-sub); margin-bottom: 6px;"><strong>Họ tên:</strong> Vũ Thị Tuyết Ngân</p>
+                <p style="font-size: 13.5px; color: var(--text-sub); margin-bottom: 6px;"><strong>Khu vực:</strong> Kiến Thụy, Hải Phòng</p>
+                <p style="font-size: 13.5px; color: var(--text-sub); margin-bottom: 6px;"><strong>Đơn vị:</strong> Khoa CNTT – ĐH Hải Phòng</p>
+                <p style="font-size: 13.5px; color: var(--text-sub);"><strong>GitHub:</strong> nganvuthi1203-ux</p>
+            </div>
+        </aside>
+
+        <!-- NỘI DUNG CHÍNH -->
+        <main class="content-area">
+            <div class="bento-grid">
+
+                <!-- 1. LỜI NGỎ KẾT NỐI -->
+                <div class="card col-12" style="background: linear-gradient(135deg, #ffffff 0%, #fff3f7 100%);">
+                    <span class="pill-badge"><i class="fa-solid fa-handshake-angle"></i> Luôn sẵn sàng lắng nghe & hợp tác</span>
+                    <h2 style="font-size: 26px; margin-bottom: 10px;">Hãy Cùng Nhau <span class="gradient-text">Kết Nối & Chia Sẻ</span></h2>
+                    <p>
+                        Dù bạn là thầy cô, bạn bè cùng lớp <strong>A4-K55 THPT Kiến Thụy</strong>, đồng môn tại <strong>Khoa CNTT – Đại học Hải Phòng</strong> hay những người yêu thích thiết kế UI/UX, lập trình và diễn hoạt 2D, đừng ngần ngại để lại lời nhắn cho mình nhé!
+                    </p>
+                </div>
+
+                <!-- 2. CÁC KÊNH KẾT NỐI TRỰC TUYẾN -->
+                <div id="kenhketnoi" class="card col-5">
+                    <div class="card-header">
+                        <div class="icon-box soft-rose"><i class="fa-solid fa-address-book"></i></div>
+                        <h3>Thông Tin Kết Nối</h3>
+                    </div>
+                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 14px; font-size: 14px; color: var(--text-sub);">
+                        <li>
+                            <strong><i class="fa-brands fa-github" style="color: var(--rose-deep); width: 20px;"></i> GitHub Cá Nhân:</strong><br>
+                            <a href="https://github.com/nganvuthi1203-ux" target="_blank" style="color: var(--rose-deep); font-weight: 700; text-decoration: underline;">github.com/nganvuthi1203-ux</a>
+                        </li>
+                        <li>
+                            <strong><i class="fa-solid fa-graduation-cap" style="color: var(--rose-deep); width: 20px;"></i> Trường Học:</strong><br>
+                            Khoa Công nghệ thông tin – Trường Đại học Hải Phòng (MSV: 233148201139)
+                        </li>
+                        <li>
+                            <strong><i class="fa-solid fa-school" style="color: var(--rose-deep); width: 20px;"></i> Cựu Học Sinh:</strong><br>
+                            Lớp A4-K55 – Trường THPT Kiến Thụy, Hải Phòng
+                        </li>
+                        <li>
+                            <strong><i class="fa-solid fa-location-dot" style="color: var(--rose-deep); width: 20px;"></i> Địa Chỉ:</strong><br>
+                            Huyện Kiến Thụy, Thành phố Hải Phòng, Việt Nam
+                        </li>
+                    </ul>
+
+                    <div class="chip-list" style="margin-top: 18px;">
+                        <span class="chip">Hợp tác UI/UX</span>
+                        <span class="chip">Dự án Web/App</span>
+                        <span class="chip">Diễn hoạt 2D</span>
+                    </div>
+                </div>
+
+                <!-- 3. BIỂU MẪU GỬI LỜI NHẮN TRỰC TIẾP -->
+                <div id="guiloinhan" class="card col-7" style="background: linear-gradient(135deg, #ffffff 0%, #fff6f9 100%);">
+                    <div class="card-header">
+                        <div class="icon-box soft-peach"><i class="fa-solid fa-paper-plane"></i></div>
+                        <h3>Gửi Lời Nhắn Cho Tuyết Ngân</h3>
+                    </div>
+                    <form id="contactForm" onsubmit="return handleContactSubmit(event)">
+                        <div class="form-group">
+                            <label for="senderName">Họ và tên của bạn *</label>
+                            <input type="text" id="senderName" class="form-control" placeholder="Ví dụ: Nguyễn Minh Anh...">
+                        </div>
+                        <div class="form-group">
+                            <label for="senderEmail">Email hoặc số điện thoại liên hệ *</label>
+                            <input type="text" id="senderEmail" class="form-control" placeholder="example@gmail.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="senderTopic">Chủ đề kết nối *</label>
+                            <select id="senderTopic" class="form-control">
+                                <option value="Trao đổi học tập & dự án CNTT">Trao đổi học tập & dự án CNTT</option>
+                                <option value="Hợp tác thiết kế UI/UX hoặc Diễn hoạt 2D">Hợp tác thiết kế UI/UX hoặc Diễn hoạt 2D</option>
+                                <option value="Giao lưu bạn bè THPT Kiến Thụy / HPU">Giao lưu bạn bè THPT Kiến Thụy / HPU</option>
+                                <option value="Góp ý giao diện Website cá nhân">Góp ý giao diện Website cá nhân</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="senderMsg">Nội dung lời nhắn *</label>
+                            <textarea id="senderMsg" rows="4" class="form-control" placeholder="Viết vài dòng nhắn gửi tới mình nhé..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                            <i class="fa-solid fa-heart"></i> Gửi Lời Nhắn Ngay
+                        </button>
+                    </form>
+
+                    <!-- Thông báo phản hồi mềm mại sau khi gửi -->
+                    <div id="contactFeedback" style="display: none; margin-top: 14px; padding: 14px 18px; border-radius: 16px; background: var(--rose-soft); color: var(--rose-deep); font-size: 13.5px; font-weight: 600; border: 1px dashed var(--rose-main);"></div>
+                </div>
+
+                <!-- 4. CÂU HỎI THƯỜNG GẶP -->
+                <div id="hoidap" class="card col-12">
+                    <div class="card-header">
+                        <div class="icon-box soft-lavender"><i class="fa-solid fa-circle-question"></i></div>
+                        <h3>Một Số Câu Hỏi Thường Gặp</h3>
+                    </div>
+                    <details class="faq-item" open>
+                        <summary>1. Mình có thể kết nối với bạn để cùng làm dự án Web, App hoặc thiết kế Figma không?</summary>
+                        <p>Chắc chắn rồi! Mình rất hào hứng tham gia các dự án nhóm về thiết kế giao diện UI/UX trên Figma, phát triển Web (HTML/CSS/Tailwind) hoặc ứng dụng di động (Android, Flutter). Bạn chỉ cần để lại thông tin ở biểu mẫu phía trên nhé.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>2. Bạn có nhận thiết kế nhân vật hoặc diễn hoạt 2D ngắn bằng phần mềm Moho không?</summary>
+                        <p>Có ạ! Sau kỳ thực tập 2D Animator, mình có kinh nghiệm vẽ nhân vật vector, gắn xương (rigging) và diễn hoạt chuyển động 2D trên Moho cho các video giới thiệu hoặc bài giảng tương tác.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>3. Bạn từng học lớp nào ở Trường THPT Kiến Thụy?</summary>
+                        <p>Mình là cựu học sinh lớp <strong>A4-K55</strong> (niên khóa 2020 – 2023) của Trường THPT Kiến Thụy, Hải Phòng. Bạn có thể ghé thăm mục <em>Trường THPT cũ</em> trên thanh menu để xem thước phim và album ảnh kỷ niệm của lớp mình.</p>
+                    </details>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>&copy; 2026 <strong>Vũ Thị Tuyết Ngân</strong> – Khoa CNTT, Trường Đại học Hải Phòng</span>
+            <span>MSV: 233148201139 • Cảm ơn bạn đã ghé thăm!</span>
+        </div>
+    </footer>
+
+    <script>
+        function tryNextAvatar(img, fallbackText) {
+            const candidates = ['anh/avatar.png', 'anh/avatar.jpeg', 'anh/avatar.webp', 'avatar.jpg', 'avatar.png'];
+            const step = parseInt(img.dataset.step || '0', 10);
+            if (step < candidates.length) {
+                img.dataset.step = step + 1;
+                img.src = candidates[step];
+            } else {
+                img.style.display = 'none';
+                img.parentElement.innerHTML = fallbackText;
+            }
+        }
+
+        function handleContactSubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById('senderName').value.trim();
+            const email = document.getElementById('senderEmail').value.trim();
+            const topic = document.getElementById('senderTopic').value;
+            const msg = document.getElementById('senderMsg').value.trim();
+            const feedback = document.getElementById('contactFeedback');
+
+            if (!name || !email || !msg) {
+                feedback.style.display = 'block';
+                feedback.innerHTML = '<i class="fa-solid fa-circle-exclamation"></i> Bạn vui lòng điền đầy đủ Họ tên, Email và Nội dung lời nhắn trước khi gửi nhé!';
+                return false;
+            }
+
+            feedback.style.display = 'block';
+            feedback.innerHTML = '<i class="fa-solid fa-heart"></i> Cảm ơn <strong>' + name + '</strong>! Lời nhắn về chủ đề <em>“' + topic + '”</em> đã được ghi nhận. Tuyết Ngân sẽ phản hồi qua <strong>' + email + '</strong> sớm nhất nhé!';
+            document.getElementById('contactForm').reset();
+            return false;
+        }
+    </script>
+
+</body>
+</html>
