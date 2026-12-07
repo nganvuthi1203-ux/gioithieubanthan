@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập | Vũ Thị Tuyết Ngân</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand-box">
+                <div class="brand-logo">
+                    <img src="anh/avatar.jpg" alt="Vũ Thị Tuyết Ngân">
+                </div>
+                <div class="brand-text">
+                    <h1>Vũ Thị Tuyết Ngân</h1>
+                    <p>Góc nhỏ cá nhân • Sinh viên Công nghệ thông tin – ĐH Hải Phòng</p>
+                </div>
+            </div>
+            <div class="header-badge">
+                <i class="fa-solid fa-heart"></i> Hải Phòng • MSV: 233148201139
+            </div>
+        </div>
+    </header>
+
+    <main class="login-page">
+        <div class="container login-layout">
+            <section class="login-intro">
+                <span class="pill-badge"><i class="fa-solid fa-lock"></i> Khu vực thành viên</span>
+                <h2>Chào mừng bạn trở lại</h2>
+                <p>Đăng nhập để tiếp tục khám phá những góc nhỏ trong hành trình học tập và cuộc sống của mình.</p>
+            </section>
+
+            <section class="login-card" aria-labelledby="login-title">
+                <span class="icon-box soft-rose"><i class="fa-solid fa-user-shield"></i></span>
+                <h2 id="login-title">Đăng nhập</h2>
+                <p class="login-subtitle">Nhập thông tin tài khoản của bạn</p>
+
+                <form class="login-form" id="loginForm">
+                    <div class="form-field">
+                        <label for="email">Email</label>
+                        <div class="input-wrap">
+                            <i class="fa-solid fa-envelope"></i>
+                            <input id="email" name="email" type="email" value="nganvuthi1203@gmail.com" autocomplete="email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="password">Mật khẩu</label>
+                        <div class="input-wrap">
+                            <i class="fa-solid fa-key"></i>
+                            <input id="password" name="password" type="password" placeholder="Nhập mật khẩu" autocomplete="current-password" required>
+                            <button class="password-toggle" type="button" aria-label="Hiện mật khẩu" onclick="togglePassword()">
+                                <i class="fa-solid fa-eye" id="passwordIcon"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="remember-me">
+                            <input id="remember" type="checkbox">
+                            Ghi nhớ đăng nhập
+                        </label>
+                    </div>
+
+                    <button class="btn btn-primary login-submit" type="submit">
+                        <i class="fa-solid fa-right-to-bracket"></i> Đăng nhập
+                    </button>
+                    <p class="login-message" id="loginMessage" role="status"></p>
+                </form>
+
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>&copy; 2026 <strong>Vũ Thị Tuyết Ngân</strong> – Khoa CNTT, Trường Đại học Hải Phòng</span>
+            <span>Cựu học sinh lớp A4-K55 • THPT Kiến Thụy</span>
+        </div>
+    </footer>
+
+    <script>
+        const form = document.getElementById('loginForm');
+        const emailInput = document.getElementById('email');
+        const passwordInput = document.getElementById('password');
+        const message = document.getElementById('loginMessage');
+
+        if (localStorage.getItem('rememberedEmail') === emailInput.value) {
+            document.getElementById('remember').checked = true;
+        }
+
+        function togglePassword() {
+            const icon = document.getElementById('passwordIcon');
+            const isHidden = passwordInput.type === 'password';
+            passwordInput.type = isHidden ? 'text' : 'password';
+            icon.className = isHidden ? 'fa-solid fa-eye-slash' : 'fa-solid fa-eye';
+        }
+
+        form.addEventListener('submit', function (event) {
+            event.preventDefault();
+            const email = emailInput.value.trim();
+            const password = passwordInput.value;
+            const remember = document.getElementById('remember').checked;
+
+            if (email === 'nganvuthi1203@gmail.com' && password === '123456') {
+                message.className = 'login-message success';
+                message.textContent = 'Đăng nhập thành công!';
+                if (remember) {
+                    localStorage.setItem('rememberedEmail', email);
+                } else {
+                    localStorage.removeItem('rememberedEmail');
+                }
+                setTimeout(function () {
+                    window.location.href = 'index.html';
+                }, 700);
+            } else {
+                message.className = 'login-message error';
+                message.textContent = 'Email hoặc mật khẩu không đúng.';
+            }
+        });
+    </script>
+</body>
+</html>
