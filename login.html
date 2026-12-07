@@ -6,6 +6,7 @@
     <title>Đăng nhập | Vũ Thị Tuyết Ngân</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
+    <script src="auth.js"></script>
 </head>
 <body>
     <header class="site-header">
@@ -110,9 +111,12 @@
                 message.textContent = 'Đăng nhập thành công!';
                 if (remember) {
                     localStorage.setItem('rememberedEmail', email);
+                    localStorage.setItem('siteAuthenticated', 'true');
                 } else {
                     localStorage.removeItem('rememberedEmail');
+                    localStorage.removeItem('siteAuthenticated');
                 }
+                sessionStorage.setItem('siteAuthenticated', 'true');
                 setTimeout(function () {
                     window.location.href = 'index.html';
                 }, 700);

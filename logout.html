@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng xuất | Vũ Thị Tuyết Ngân</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="auth.js"></script>
+</head>
+
+
+    <main class="login-page">
+        <div class="container login-layout">
+            <section class="login-intro">
+                <span class="pill-badge"><i class="fa-solid fa-right-from-bracket"></i> Đăng xuất</span>
+                <h2>Hẹn gặp lại bạn nhé!</h2>
+                <p>Bạn có thể đăng xuất khỏi phiên hiện tại. Email đăng nhập đã chọn ghi nhớ vẫn được lưu trên thiết bị này.</p>
+            </section>
+
+            <section class="login-card" aria-labelledby="logout-title">
+                <span class="icon-box soft-rose"><i class="fa-solid fa-door-open"></i></span>
+                <h2 id="logout-title">Bạn muốn đăng xuất?</h2>
+                <p class="login-subtitle">Phiên đăng nhập trên thiết bị này sẽ được kết thúc.</p>
+                <div class="login-form">
+                    <button class="btn btn-primary login-submit" id="logoutButton" type="button">
+                        <i class="fa-solid fa-right-from-bracket"></i> Đăng xuất
+                    </button>
+                    <p class="login-message" id="logoutMessage" role="status"></p>
+                    <a class="btn btn-outline login-submit" href="login.html">Đăng nhập lại</a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script>
+        document.getElementById('logoutButton').addEventListener('click', function () {
+            sessionStorage.removeItem('siteAuthenticated');
+            localStorage.removeItem('siteAuthenticated');
+            document.getElementById('logoutMessage').textContent = 'Bạn đã đăng xuất thành công.';
+            this.disabled = true;
+            window.setTimeout(function () {
+                window.location.replace('login.html');
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
